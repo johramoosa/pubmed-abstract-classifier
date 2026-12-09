@@ -1,4 +1,6 @@
 # Biomedical Abstract Section Classifier
+Summary:
+Built an independent NLP classification project using PyTorch on the PubMed 20k RCT dataset to automatically label sentence-level sections of biomedical abstracts. Designed a controlled benchmark across eight modeling approaches and two CNN configurations (evaluated across three random seeds), achieving 85.24% accuracy and 0.801 macro-F1 on held-out test data. Wrapped the selected model in a FastAPI development API with input validation and automated tests for valid and invalid requests, backed by GitHub Actions continuous integration. Used AI coding assistance to accelerate implementation and debugging while enforcing verification through raw-data inspection, controlled comparisons, and unit testing.
 
 The experiment notebook currently relies on previously saved checkpoints
 for some sections and does not yet support a complete run from scratch.
